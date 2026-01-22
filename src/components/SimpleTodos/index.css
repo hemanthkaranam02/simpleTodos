@@ -1,0 +1,31 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffc2a0;
+  min-height: 100vh;
+}
+
+.simple-todos-container {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+}
+
+.heading {
+  color: #ff8542;
+  font-family: 'Roboto';
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.todos-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
